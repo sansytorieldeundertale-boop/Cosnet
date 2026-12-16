@@ -37,7 +37,7 @@ def home():
 
 
 @app.get("/profiles")
-@app.get("/profile")
+@app.get("/profiles")
 def profiles():
     return proxy("/profiles")
 
