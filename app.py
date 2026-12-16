@@ -43,9 +43,9 @@ def profiles():
 
 
 @app.get("/portafolio")
-@app.get("/portfolio")
-def portfolio():
-    return proxy("/portfolio")
+@app.get("/portafolio")
+def portafolio():
+    return proxy("/portafolio")
 
 
 @app.get("/events")
